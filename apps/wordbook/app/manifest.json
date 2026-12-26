@@ -1,0 +1,12 @@
+{
+  "app_id": "wordbook",
+  "display_name": "\u751f\u8bcd\u672c",
+  "version": "0.1.2",
+  "author": "",
+  "description": "\u82f1\u8bed\u67e5\u8bcd\u4e0e\u6309\u65e5\u671f\u8bb0\u5f55\u7684\u751f\u8bcd\u672c\uff1a\u5185\u5d4c\u79bb\u7ebf\u8bcd\u5178\uff0c\u8054\u7f51\u8865\u5145\u4f8b\u53e5\u3002",
+  "entry": "index.lua",
+  "api": "2.26",
+  "permissions": [
+    "net"
+  ]
+}

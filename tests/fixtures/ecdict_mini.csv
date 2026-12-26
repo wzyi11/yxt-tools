@@ -1,0 +1,15 @@
+word,phonetic,definition,translation,pos,collins,oxford,tag,bnc,frq,exchange,detail,audio
+apple,'æpl,,n. 苹果,n:100,3,1,,100,100,,,
+buzz,bʌz,,"n. 嗡嗡声
+v. 发出嗡嗡声",,1,0,,200,200,,,
+Apple,'æpl,,n. 苹果公司,,3,1,,10,10,,,
+ice-cream,'aɪskriːm,,n. 冰淇淋,,1,0,,50,50,,,
+two words,'tuː,,pron. 两个词,,1,0,,50,50,,,
+abc1,əb,,n. 测试,,1,0,,50,50,,,
+zzzz,z,,,,1,0,,50,50,,,
+nophon,,,n. 无音标,,1,0,,50,50,,,
+longword,lɒŋ,,n. 这是一个非常长的翻译用来测试截断并且超出一百字节的释义还有更多内容并且超出一百字节的释义还有更多内容,,1,0,,50,50,,,
+rare,reə,,adj. 稀有,,0,0,,0,0,,,
+tagword,tæɡ,,n. 标签词,,0,0,cet4,0,0,,,
+freqword,friːk,,n. 频词,,0,0,,500,60000,,,
+faraway,'fɑːrəweɪ,,n. 太远,,0,0,,500,60001,,,
